@@ -1,4 +1,5 @@
 The core concept behind the final system behind Parking Panic is that of 'arrangements'.  An arrangement describes the locations of all vehicles at a given point in time.  In mathematical terminology, if Parking Panic is a state machine then an arrangement is its state at a given point.  An arrangement divides the parking lot into thirty-six squares and describes which vehicles occupy each.  For instance, if we described the arrangement depicted in the image below, we would say:
+
 +The hero vehicle is in the 14th and 15th squares
 +There is a vehicle in the 1st and 2nd squares
 +There is a vehicle in the 6th, 12th, and 18th squares
