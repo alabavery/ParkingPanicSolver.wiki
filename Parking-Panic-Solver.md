@@ -3,3 +3,5 @@ Parking Panic is a game on the website [coolmath-games](http://www.coolmath-game
 Make no mistake, although it is ostensibly a children's game, as you get into the higher levels, things can get tough.  But have no fear - you can use Parking Panic Solver to solve these levels for you!
 
 Parking Panic Solver is a [Python 3](https://www.python.org/download/releases/3.0.1/) program that takes as input the starting state for a level of Parking Panic and outputs a description of all the moves needed to complete the level.  It then depicts those moves graphically through [PyPlot](http://matplotlib.org/api/pyplot_api.html).
+
+Browse the other pages in this Wiki to learn more.
