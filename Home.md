@@ -1,1 +1,3 @@
 Parking Panic Solver can now solve every level!
+
+Parking Panic is a game on the website [coolmath-games](http://www.coolmath-games.com/) that millenials played in their early adolescent years, before more exciting internet games existed.  In each level of the game, the player is tasked with shifting vehicles in a parking lot in such a way that one particular can exit the lot.  It is sort of like a more complex version of [the slide puzzle game](http://www.tobar.co.uk/slide-number-puzzle).  The easiest way to understand how the game works is [to just play the first level](http://www.coolmath-games.com/0-parking-panic) (you may want to turn the sound on your computer off).
