@@ -6,3 +6,5 @@ There are four basic steps in that set of procedures, each of which is character
 2. Loop through the other vehicles.  Try to move each one square in any direction.
 3. Try to move the 'hero' vehicle one square away from the exit.
 4. Return to the previous arrangement (Success guaranteed).
+
+The data structure used to implement this algorithm is a linked list that grows and shrinks as the algorithm runs.  Each node in the list represents a unique arrangement.  Each iteration through the four procedures above either creates the next node in the list (if one of the first three procedures is successful) or returns to the previous node in the list (if none of the first three procedures are successful).
