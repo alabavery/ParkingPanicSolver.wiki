@@ -1,6 +1,7 @@
 As explained in the Arrangements page, Parking Panic can be thought of as a state machine in which each state is an arrangement of vehicles across the lot.  The machine has a fixed start state - the arrangement that starts the level - and continues until it reaches a state in which the 'hero' vehicle is exiting the lot.  Therefore, the central algorithm for ParkingPanicSolver begins at the first arrangement of the level and loops through a set of procedures until an arrangement in which the 'hero' vehicle is exiting is reached.
 
 There are five basic steps in that set of procedures.  If one of those steps is 'successful' then move to the next iteration of the loop.  The steps are as follows:
+
 1. Try to move the 'hero' vehicle one square toward the exit.
 2. Loop through the other vehicles.  Try to move each one square in any direction.
 3. Try to move the 'hero' vehicle one square away from the exit.
