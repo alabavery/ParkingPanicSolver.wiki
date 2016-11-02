@@ -10,5 +10,5 @@ The core concept behind the final system behind Parking Panic is that of 'arrang
 + There is a vehicle in the 33rd, 34th and 35th squares
 
 ![Parking Panic Level1](http://i.imgur.com/71vskXK.png)
-[![Demo CountPages alpha](http://share.gifyoutube.com/KzB6Gb.gif)](https://www.youtube.com/watch?v=ek1j272iAmc)
+[![Demo CountPages alpha](https://gifs.com/gif/parkingpanicsolver-demo-Mj7nYO)](https://www.youtube.com/watch?v=XMG7LTKAoFg)
 
